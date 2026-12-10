@@ -1,6 +1,6 @@
 # NeuroTriarch
 
-Semi-modular synthesizer. A paraphonic semi-modular synthesizer with a rack of up to 13 modules and a patch cable for every connection. Part of the Neuro Audio plugin family.
+Semi-modular synthesizer. A paraphonic semi-modular synthesizer with a rack of up to 15 modules and a patch cable for every connection. Part of the Neuro Audio plugin family.
 
 ![NeuroTriarch](NeuroTriarch-screenshot.png)
 
