@@ -14,3 +14,4 @@ Semi-modular synthesizer. A paraphonic semi-modular synthesizer with a rack of u
 
 - Windows 64-bit, VST3. Early release.
 - The source code is not published.
+- Native AAX for Pro Tools is planned.
